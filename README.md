@@ -21,11 +21,8 @@ features:
   - 在页面宽度小于一定值时，显示列表
   - 鼠标悬停 歌名/歌名翻译 行时，文本后缀显示可复制图标
 
-+ 从xlsx歌单文件自动获取歌单信息
-  - 通过 converter.js 构建时 (dev, build) 自动更新
-  - base
-    - 需要手动调用 converter.exe/converter.py 进行更新
-      - source: vup-song-list-main
++ 从 scripts/music_data.csv 自动获取歌单信息
+  - 更新 CSV 后，运行 npm run dev 或 npm run build 即可生成网站歌单
 
 + 歌单信息
   - 支持 序号，歌曲名，歌名翻译，原唱，语言，备注，时间，次数，歌切 列数据
@@ -137,7 +134,7 @@ features:
 + ...
 
 持续更新，
-+ 完善歌单信息，显示xlsx歌单文件中的更多内容
++ 完善歌单信息，显示 CSV 歌单中的更多内容
 + 基于 *三理Mit3uri* 个人特色的页面风格
 + 优化页面
 + 完善文档
